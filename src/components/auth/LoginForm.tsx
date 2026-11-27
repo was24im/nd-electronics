@@ -43,25 +43,26 @@ export function LoginForm({ portal }: { portal: "admin" | "staff" }) {
   }
 
   return (
-    <div className="min-h-screen flex flex-col items-center justify-center bg-slate-950 px-4 py-12 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,#1e3a8a33,transparent_60%)] pointer-events-none" />
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gradient-to-br from-blue-50 via-white to-sky-50 px-4 py-12 relative overflow-hidden">
+      <div className="absolute -top-32 right-0 h-96 w-96 rounded-full bg-blue-200/30 blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-32 left-0 h-96 w-96 rounded-full bg-sky-200/30 blur-3xl pointer-events-none" />
       <div className="w-full max-w-md relative z-10 space-y-5">
-        <div className="flex items-center justify-between text-slate-300">
+        <div className="flex items-center justify-between text-slate-600">
           <Link
             href="/"
-            className="inline-flex items-center gap-1.5 text-xs font-medium hover:text-white"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold hover:text-blue-700 transition-colors"
           >
             <ArrowLeft className="h-3.5 w-3.5" /> Public Website
           </Link>
           <Link
             href={isAdmin ? "/staff/login" : "/admin/login"}
-            className="text-xs font-medium text-blue-400 hover:text-blue-300"
+            className="text-xs font-semibold text-blue-600 hover:text-blue-700"
           >
             {isAdmin ? "Staff Portal →" : "Admin Console →"}
           </Link>
         </div>
 
-        <Card className="border-slate-800 bg-white shadow-2xl">
+        <Card className="border-blue-100/80 bg-white shadow-xl shadow-blue-900/5">
           <CardHeader className="space-y-2 pb-4">
             <div className="flex items-center gap-2.5">
               <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-blue-600 text-white">

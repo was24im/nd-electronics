@@ -171,8 +171,8 @@ async function main() {
       googleMapsLink: "https://maps.google.com/?q=Peenya+Industrial+Area+Bengaluru",
       googleMapsEmbedUrl:
         "https://www.google.com/maps?q=Peenya+Industrial+Area+Bengaluru&output=embed",
-      primaryColor: "#0f172a",
-      secondaryColor: "#1e293b",
+      primaryColor: "#2563eb",
+      secondaryColor: "#f8fafc",
       accentColor: "#2563eb",
       headerConfig: {
         showTopBar: true,

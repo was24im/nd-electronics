@@ -170,27 +170,27 @@ export function PortalShell({
       {/* Sidebar */}
       <aside
         className={cn(
-          "fixed inset-y-0 left-0 z-50 flex flex-col border-r border-slate-800 bg-slate-950 text-slate-200 transition-all duration-200 lg:static",
+          "fixed inset-y-0 left-0 z-50 flex flex-col border-r border-slate-200 bg-white text-slate-700 transition-all duration-200 lg:static shadow-2xs",
           collapsed ? "w-16" : "w-64",
           mobileOpen ? "translate-x-0" : "-translate-x-full lg:translate-x-0"
         )}
       >
-        <div className="flex h-16 items-center justify-between border-b border-slate-800 px-3.5">
+        <div className="flex h-16 items-center justify-between border-b border-slate-100 px-3.5">
           <Link href={visibleNav[0]?.href || "/"} className="flex items-center gap-2.5 overflow-hidden">
-            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-blue-600 text-white">
+            <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white shadow-xs shadow-blue-600/25">
               <Zap className="h-5 w-5" />
             </div>
             {!collapsed && (
               <div className="truncate">
-                <div className="text-sm font-bold text-white leading-tight">ND Electronics</div>
-                <div className="text-[11px] text-slate-400 truncate">{portalTitle}</div>
+                <div className="text-sm font-bold text-slate-900 leading-tight">ND Electronics</div>
+                <div className="text-[11px] font-medium text-blue-600 truncate">{portalTitle}</div>
               </div>
             )}
           </Link>
           <button
             type="button"
             onClick={() => setCollapsed((c) => !c)}
-            className="hidden lg:inline-flex rounded-md p-1 text-slate-400 hover:bg-slate-800 hover:text-white cursor-pointer"
+            className="hidden lg:inline-flex rounded-md p-1 text-slate-400 hover:bg-blue-50 hover:text-blue-700 cursor-pointer"
             aria-label="Toggle sidebar"
           >
             {collapsed ? <ChevronRight className="h-4 w-4" /> : <ChevronLeft className="h-4 w-4" />}
@@ -198,7 +198,7 @@ export function PortalShell({
           <button
             type="button"
             onClick={() => setMobileOpen(false)}
-            className="lg:hidden rounded-md p-1 text-slate-400 hover:text-white"
+            className="lg:hidden rounded-md p-1 text-slate-400 hover:text-slate-700"
           >
             <X className="h-5 w-5" />
           </button>
@@ -219,10 +219,10 @@ export function PortalShell({
                 onClick={() => setMobileOpen(false)}
                 title={collapsed ? item.label : undefined}
                 className={cn(
-                  "flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium transition-colors",
+                  "flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition-colors",
                   active
-                    ? "bg-blue-600 text-white shadow-xs"
-                    : "text-slate-300 hover:bg-slate-900 hover:text-white"
+                    ? "bg-blue-600 text-white shadow-sm shadow-blue-600/20"
+                    : "text-slate-600 hover:bg-blue-50/80 hover:text-blue-700"
                 )}
               >
                 <Icon className="h-4 w-4 shrink-0" />
@@ -232,11 +232,11 @@ export function PortalShell({
           })}
         </nav>
 
-        <div className="border-t border-slate-800 p-2.5 space-y-1">
+        <div className="border-t border-slate-100 p-2.5 space-y-1">
           <Link
             href="/"
             target="_blank"
-            className="flex items-center gap-3 rounded-lg px-3 py-2 text-xs font-medium text-slate-400 hover:bg-slate-900 hover:text-white"
+            className="flex items-center gap-3 rounded-xl px-3 py-2 text-xs font-semibold text-slate-600 hover:bg-blue-50 hover:text-blue-700"
           >
             <ExternalLink className="h-4 w-4 shrink-0" />
             {!collapsed && <span>View Public Site</span>}
@@ -244,7 +244,7 @@ export function PortalShell({
           <button
             type="button"
             onClick={handleLogout}
-            className="flex w-full items-center gap-3 rounded-lg px-3 py-2 text-xs font-medium text-red-400 hover:bg-slate-900 hover:text-red-300 cursor-pointer"
+            className="flex w-full items-center gap-3 rounded-xl px-3 py-2 text-xs font-semibold text-red-600 hover:bg-red-50 cursor-pointer"
           >
             <LogOut className="h-4 w-4 shrink-0" />
             {!collapsed && <span>Sign Out</span>}

@@ -40,18 +40,15 @@ export default async function ContactPage({
 
   return (
     <div className="bg-slate-50 min-h-screen">
-      <section
-        className="py-14 text-white"
-        style={{ backgroundColor: site?.primaryColor || "#0f172a" }}
-      >
+      <section className="py-14 bg-gradient-to-br from-white via-blue-50/70 to-sky-50 border-b border-blue-100">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
-          <span className="inline-block rounded-full bg-blue-500/20 px-3 py-1 text-xs font-semibold text-blue-300">
-            Sales & Technical Desk
+          <span className="inline-block rounded-full border border-blue-200 bg-blue-50 px-3 py-1 text-xs font-semibold text-blue-700">
+            Sales &amp; Technical Desk
           </span>
-          <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold">
+          <h1 className="mt-3 text-3xl sm:text-4xl font-extrabold text-slate-900">
             {heroSection?.title || "Contact ND Electronics"}
           </h1>
-          <p className="mt-2 max-w-2xl text-slate-300 text-sm sm:text-base">
+          <p className="mt-2 max-w-2xl text-slate-600 text-sm sm:text-base">
             {heroSection?.subtitle ||
               "Submit your query to receive an instant reference ID and fast response from our team."}
           </p>
